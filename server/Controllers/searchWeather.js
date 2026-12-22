@@ -12,5 +12,6 @@ export const searchWeather = async (req,res) => {
     res.send(data)
   } catch (error) {
     console.error(error);
+    res.status(500).json({ error: { message: 'Unable to fetch weather data' } });
   }
 };

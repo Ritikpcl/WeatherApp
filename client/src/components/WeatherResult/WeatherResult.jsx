@@ -11,9 +11,9 @@ export default function WeatherResult({data:data, mode:mode}) {
       <div className={mode ? 'result-light' : 'result-dark'}>    
       <p>
       <span className='city-name'>{city}</span>
-      <span className='temp'>{temp}&deg;</span>celcius
+      <span className='temp'>{temp}&deg;</span>Celsius
       </p>  
-      <img className='weather-image' src={`${icon}`}/>
+      <img className='weather-image' src={`${icon}`} alt={weather} />
       <p>{weather}</p>
     </div> : <></>
     }
